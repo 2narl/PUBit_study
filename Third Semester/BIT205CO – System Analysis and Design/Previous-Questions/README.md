@@ -169,10 +169,98 @@ This folder contains previous examination question papers for **Purbanchal Unive
     - **(c)** System maintenance
 
 ### 2022
-- *Question paper not added yet.*
+
+**University:** Purbanchal University  
+**Program:** Bachelor of Information Technology (B.I.T.) — Third Semester (Final)  
+**Subject:** BIT205CO / BIT270CO: System Analysis & Design *(New/Back Course)*  
+**Duration:** 03:00 hrs.  
+**Full Marks:** 80 | **Pass Marks:** 32
+
+> Candidates are required to give their answers in their own words as far as practicable. Figures in the margin indicate full marks.
+
+---
+
+## Group A
+**Answer TWO questions.** *(2 × 12 = 24)*
+
+1. A supermarket needs to develop the following software to encourage regular customers. For this, the customer needs to supply his/her residence address, telephone number, and driving license number. Each customer who registers for this scheme is assigned a unique customer number (CN) by the computer. A customer can present his CN to the check-out staff when he makes any purchase. In this case, the value of his purchase is credited against his CN. At the end of each year, the supermarket intends to award surprise gifts to 10 customers who make the highest total purchase over the year. Also, it intends to award a 22 carat gold coin to every customer whose purchase exceeded Rs 500,000. The entries against the CN are reset on the day of every year after the prize winners' lists are generated.  
+   Construct context level, level 1 and level 2 diagrams for the above problem.
+
+2. What is prototyping? Under what circumstances is it beneficial to construct a prototype? Does the construction of a prototype always increase the overall cost of software development? Explain.
+
+3. Why do we need to use a class diagram? Draw a class diagram for a Sales Management Information System explaining specialization and generalization.
+
+---
+
+## Group B
+**Answer SEVEN questions.** *(7 × 8 = 56)*
+
+4. What is requirement analysis? List and briefly explain some requirement gathering methods.
+
+5. What is Information System? What are the different types of Information System? Explain.
+
+6. What do you mean by Feasibility Study? What are the types of Feasibility Study? Explain in brief.
+
+7. Define Cohesion and Coupling. Explain the types of Cohesion.
+
+8. What do you mean by System Quality Assurance (SQA)? What are the activities involved in SQA?
+
+9. What is Structured English? Explain with example. How is it beneficial in software development?
+
+10. What is testing? What are the types of testing? Why is testing important?
+
+11. What do you mean by normalization? Explain 1NF and 2NF with example.
+
+12. What is Data Flow Diagram (DFD)? Explain the balancing of a DFD with example.
+
+---
 
 ### 2021
-- *Question paper not added yet.*
+
+**University:** Purbanchal University  
+**Program:** Bachelor of Information Technology (B.I.T.) — Third Semester (Final)  
+**Subject:** BIT270CO: System Analysis & Design *(New Course)*  
+**Duration:** 03:00 hrs.  
+**Full Marks:** 80 | **Pass Marks:** 32
+
+> Candidates are required to give their answers in their own words as far as practicable. Figures in the margin indicate full marks.
+
+---
+
+## Group A
+**Answer TWO questions.** *(2 × 12 = 24)*
+
+1. What do you mean by System Development Life Cycle? Explain with diagram of Waterfall and Spiral models.
+
+2. What is the purpose of drawing a DFD? Draw a context diagram and higher level DFD for Hospital Management System.
+
+3. What do you mean by normalization? Explain with suitable examples of 1NF, 2NF and 3NF.
+
+---
+
+## Group B
+**Answer SEVEN questions.** *(7 × 8 = 56)*
+
+4. Explain briefly the different types of Information Systems used in organizations.
+
+5. What is an Entity Relationship Diagram? Draw ERD for Library Management System.
+
+6. Explain Decision Table and Decision Tree with suitable examples.
+
+7. What is the importance of feasibility study in system analysis? Explain briefly the different types of feasibility study.
+
+8. What are different types of coupling and cohesion? Explain file organization with its different methods.
+
+9. What do you mean by system installation? Explain with figure different types of system installation methods.
+
+10. What do you mean by OOAD? Explain state diagram and use case diagram using suitable example.
+
+11. Write short notes on any TWO: **(4+4)**
+    - **(a)** Software quality
+    - **(b)** System Testing
+    - **(c)** Payback and NPV method of cost/benefit analysis
+
+---
 
 ---
 
