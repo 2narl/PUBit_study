@@ -154,7 +154,59 @@ This folder contains previous examination question papers for **Purbanchal Unive
     - **(c)** RS-232
 
 ### 2022
-- *Question paper not added yet.*
+
+**University:** Purbanchal University  
+**Program:** Bachelor of Information Technology (B.I.T.) — Third Semester (Final)  
+**Subject:** BIT202CO: Microcontroller *(New Course)*  
+**Duration:** 03:00 hrs.  
+**Full Marks:** 80 | **Pass Marks:** 32
+
+> Candidates are required to give their answers in their own words as far as practicable.  
+> Figures in the margin indicate full marks.
+
+---
+
+## Group A
+**Answer TWO questions.** *(2 × 12 = 24)*
+
+1. What is microcontroller? Draw and explain the internal block diagram of 8051 microcontroller.
+
+2. **(a)** Write the difference between `MOV`, `MOVX` and `MOVC` instructions. **[3]**  
+   **(b)** Design circuit to interface external RAM of size $16\text{K} \times 8$ with microcontroller also calculate the related addresses. **[6+3]**
+
+3. Draw and describe the pin diagram of 8051 microcontroller.
+
+---
+
+## Group B
+**Answer SEVEN questions.** *(7 × 8 = 56)*
+
+4. Describe about the Stepper motor, Analog to digital converter and Digital to analog converter. **[2+3+3]**
+
+5. What is timer? Explain the function of each bit in `TMOD` and `TCON` Register. **[1+4+3]**
+
+6. List the bit level logical instructions present in 8051 and explain in working.
+
+7. Two 8 bit numbers are stored in RAM locations `55H` and `65H`. Write an assembly language program for 8051 microcontroller to perform the following operations: **[2+3+3]**  
+   **(a)** Add these two numbers and store the result in RAM location `70H`.  
+   **(b)** Multiply these two numbers and store the result in RAM location starting from `75H` (lower bits in `75H` and higher bits in `76H`).  
+   **(c)** Divide the number from RAM location `65H` by number from RAM location `55H`. Store quotient in RAM location `77H` and remainder in RAM location `78H`.
+
+8. Write a program in C language or Assembly language for 8051 micro controller to blink all the LEDs connected to port `P1` at a slow rate so that the blinking is clearly seen. Use subroutine to create delay. Assume a Crystal frequency of $11.0592\text{ MHz}$.
+
+9. Write a program in C language or Assembly language for 8051 microcontroller to read data from port `P0` and sends it through the serial port continuously. Assume that `XTAL = 11.0592`. Set the baud rate at `9600`.
+
+10. Write the interrupt vector table of 8051 microcontroller and also explain how the registrar `IE` is used for activating interrupts.
+
+11. Describe the functions of the signals pin of a typical Liquid Crystal Display (LCD). Explain the functions of LCD command course `01H`, `06H`, `0EH` and `80H`. **[4+4]**
+
+12. Write short notes on any TWO. **[4+4]**  
+    **(a)** Stack  
+    **(b)** 9 pin RS232 signals  
+    **(c)** Interrupt Enable (`IE`) Register
+
+---
+
 
 ### 2021
 - *Question paper not added yet.*
