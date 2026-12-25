@@ -27,17 +27,17 @@ This folder contains previous examination question papers for **Purbanchal Unive
 
 2. What are linear equations? Explain with examples. Solve the following systems of equations by the factorization method.
 
-   [
-   2x_1 + 2x_2 + 3x_3 = 17
-   ]
-   [
-   3x_1 + 2x_2 + x_3 = 12
-   ]
-   [
-   5x_1 + 2x_2 + 2x_3 = 18
-   ]
+$$
+2x_1 + 2x_2 + 3x_3 = 17
+$$
+$$
+3x_1 + 2x_2 + x_3 = 12
+$$
+$$
+5x_1 + 2x_2 + 2x_3 = 18
+$$
 
-3. Find the first and second derivatives at (x = 4) from the data given below:
+3. Find the first and second derivatives at \(x=4\) from the data given below:
 
    | X | 2 | 4 | 6 | 8 | 10 |
    | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -51,9 +51,9 @@ This folder contains previous examination question papers for **Purbanchal Unive
 4. What do you mean by numerical methods? Explain absolute, relative, and percentage errors with appropriate examples.
 
 5. Obtain any one of the real roots of the given equation using the Newton-Raphson method:
-   [
-   x^3 - x - 1 = 0
-   ]
+$$
+x^3 - x - 1 = 0
+$$
 
 6. Find the cube root of 10 using the bisection method.
 
@@ -63,29 +63,29 @@ This folder contains previous examination question papers for **Purbanchal Unive
    | :--- | :---: | :---: | :---: | :---: |
    | **F(x)** | 1.000 | 1.414 | 1.732 | 2.000 |
 
-   Use it to estimate (f(2.5)).
+   Use it to estimate \(f(2.5)\).
 
 8. Solve the system by using the Gauss-Jordan method:
-   [
-   2x + 7y + 3z = 5
-   ]
-   [
-   2x + 4y + 9z = 15
-   ]
-   [
-   2x + 3y + z = 9
-   ]
+$$
+2x + 7y + 3z = 5
+$$
+$$
+2x + 4y + 9z = 15
+$$
+$$
+2x + 3y + z = 9
+$$
 
 9. Evaluate the following integral using Simpson's (1/3) rule:
-   [
-   int_{0}^{1} rac{dx}{1 + x^2}
-   ]
+$$
+int_{0}^{1} rac{dx}{1 + x^2}
+$$
 
-10. Using Euler's method, find the values of (y(0.3)) and (y(0.4)). Given:
-    [
-    rac{dy}{dx} = 2y,qquad y(0) = 1
-    ]
-    Take (h = 0.1).
+10. Using Euler's method, find the values of \(y(0.3)\) and \(y(0.4)\). Given:
+$$
+rac{dy}{dx} = 2y,qquad y(0) = 1
+$$
+    Take \(h=0.1\).
 
 ---
 
@@ -112,17 +112,17 @@ This folder contains previous examination question papers for **Purbanchal Unive
 
 2. What are linear equations? Explain with examples. Solve the following systems of equations by Gauss Siedel iteration method.
 
-   [
-   3x_1 + 6x_2 + x_3 = 16
-   ]
-   [
-   2x_1 + 4x_2 + 3x_3 = 13
-   ]
-   [
-   x_1 + 3x_2 + 2x_3 = 9
-   ]
+$$
+3x_1 + 6x_2 + x_3 = 16
+$$
+$$
+2x_1 + 4x_2 + 3x_3 = 13
+$$
+$$
+x_1 + 3x_2 + 2x_3 = 9
+$$
 
-3. Find (rac{d^2y}{dx^2}) at (x = 0.1) from the following table:
+3. Find (rac{d^2y}{dx^2}) at \(x=0.1\) from the following table:
 
    | X | 0.0 | 1.0 | 2.0 | 3.0 | 4.0 |
    | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -136,11 +136,11 @@ This folder contains previous examination question papers for **Purbanchal Unive
 4. What are numerical errors? Explain in detail the taxonomy of errors with necessary blocks.
 
 5. Obtain any one of the real roots of the given equation using the Bisection method:
-   [
-   x^3 + x^2 - 1 = 0
-   ]
+$$
+x^3 + x^2 - 1 = 0
+$$
 
-6. Find the root of the equation (f(x) = x^2 - 3x + 2) using the Newton-Raphson method. Use (x_1 = 0).
+6. Find the root of the equation (f(x) = x^2 - 3x + 2) using the Newton-Raphson method. Use \(x_1=0\).
 
 7. What is interpolation? Find the Lagrange interpolation polynomial which agrees with the following data.
 
@@ -148,31 +148,31 @@ This folder contains previous examination question papers for **Purbanchal Unive
    | :--- | :---: | :---: | :---: |
    | **Cos x** | 0.5403 | 0.4536 | 0.3624 |
 
-   Use it to estimate (cos(1.5)).
+   Use it to estimate \(\cos(1.5)\).
 
 8. Solve the system by using the Gauss-Jordan method:
-   [
-   3x_1 + 2x_2 + x_3 = 10
-   ]
-   [
-   2x_1 + 3x_2 + 2x_3 = 14
-   ]
-   [
-   x_1 + 2x_2 + 3x_3 = 14
-   ]
+$$
+3x_1 + 2x_2 + x_3 = 10
+$$
+$$
+2x_1 + 3x_2 + 2x_3 = 14
+$$
+$$
+x_1 + 2x_2 + 3x_3 = 14
+$$
 
 9. Estimate the value of the integral using Simpson's (3/8) rule. Take (h = 1).
-   [
-   int_{2}^{7} rac{1}{x},dx
-   ]
+$$
+int_{2}^{7} rac{1}{x},dx
+$$
 
-10. Using Euler's method, find the values of (y(0.2)) and (y(0.3)). Given:
-    [
-    rac{dy}{dx} = 2y,qquad y(0) = 1
-    ]
-    Take (h = 0.1).
+10. Using Euler's method, find the values of \(y(0.2)\) and \(y(0.3)\). Given:
+$$
+rac{dy}{dx} = 2y,qquad y(0) = 1
+$$
+    Take \(h=0.1\).
 
-11. Use the fourth-order Runge-Kutta method to find the value of (y(0.6)).  
+11. Use the fourth-order Runge-Kutta method to find the value of \(y(0.6)\).  
     Given: (rac{dy}{dx} = x + y), (y(0) = 3), and (h = 0.15).
 
 ---
@@ -195,12 +195,12 @@ This folder contains previous examination question papers for **Purbanchal Unive
 1. Define convergence. What is the method of iteration in solving numerical problems? Write an algorithm and a program to find a polynomial value at given point using Horner's method. **[2 + 2 + 8]**
 
 2. An object is dropped from a height of 1100 feet. By using elementary physics, the equation of motion is found to be:
-   [
-   f(t) = 1100 - 16t^2
-   ]
-   With the following set of data, approximate the data numerically in polynomial form and sketch the errors in approximation with analytical solution (f(t)) for each observation time. **[8 + 4]**
+$$
+f(t) = 1100 - 16t^2
+$$
+   With the following set of data, approximate the data numerically in polynomial form and sketch the errors in approximation with analytical solution \(f(t)\) for each observation time. **[8 + 4]**
 
-   | Time (t) (in seconds) | Height (f(t)) (in feet) |
+   | Time (t) (in seconds) | Height \(f(t)\) (in feet) |
    | :---: | :---: |
    | 0 | 1100 |
    | 1 | 1084 |
@@ -209,15 +209,15 @@ This folder contains previous examination question papers for **Purbanchal Unive
    | 4 | 844 |
 
 3. When is iteration used? Solve the system of equations using the Gauss-Seidel iterative method. **[2 + 10]**
-   [
-   4x + y + z = -2
-   ]
-   [
-   2x + 4y - z = 1
-   ]
-   [
-   2x - 3y + 6z = 1
-   ]
+$$
+4x + y + z = -2
+$$
+$$
+2x + 4y - z = 1
+$$
+$$
+2x - 3y + 6z = 1
+$$
 
 ---
 
