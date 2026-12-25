@@ -54,6 +54,8 @@
 
 ---
 
+---
+
 ## 2025
 
 **Program:** Bachelor in Information Technology (B.I.T.) — Third Semester / Final  
@@ -101,6 +103,56 @@
     - **(a)** Priority queue
     - **(b)** Adjancy *(Adjacency)* matrix representation
     - **(c)** Types of data structure
+
+---
+
+---
+
+## 2024 (Final / Back)
+
+**Program:** Bachelor in Information Technology (B.I.T.) — Third Semester / Final / Back  
+**Subject:** BIT203CO / BIT273CO / BIT215CS: Data Structure & Algorithm  
+**Duration:** 03:00 hrs.  
+**Full Marks:** 80 | **Pass Marks:** 32
+
+> Candidates are required to give their answers in their own words as far as practicable. Figures in the margin indicate full marks.
+
+---
+
+### Group A
+**Answer TWO questions.** *(2 × 12 = 24)*
+
+1. Explain different types of graphs. Discuss shortest path algorithm with example.
+
+2. Explain binary tree with its type. Discuss Huffman algorithm with proper example.
+
+3. Explain the advantage of circular queue over linear queue. Write an algorithm to insert and delete an element in a linear queue.
+
+---
+
+### Group B
+**Answer SEVEN questions.** *(7 × 8 = 56)*
+
+4. Discuss stack with its operations and applications.
+
+5. Explain the algorithm for evaluating a postfix expression.
+
+6. Explain linked list with its types. Differentiate between recursion with iteration.
+
+7. Explain ADT and its application. Discuss about TOH.
+
+8. Discuss different tree traversal methods with example.
+
+9. What is sorting? Explain merge sort with proper example.
+
+10. What is spanning tree? Explain with example.
+
+11. Explain different types of hash collision resolution techniques in brief.
+
+12. Write short notes on Any TWO: **[2 × 4 = 8]**
+    - **(a)** Priority queue
+    - **(b)** Hash function
+    - **(c)** Big O notation
 
 ---
 
@@ -166,48 +218,70 @@
 
 ---
 
-## 2024 (Final / Back)
-
-**Program:** Bachelor in Information Technology (B.I.T.) — Third Semester / Final / Back  
-**Subject:** BIT203CO / BIT273CO / BIT215CS: Data Structure & Algorithm  
-**Duration:** 03:00 hrs.  
-**Full Marks:** 80 | **Pass Marks:** 32
-
-> Candidates are required to give their answers in their own words as far as practicable. Figures in the margin indicate full marks.
-
 ---
+
+## 2022
+
+**Program:** Bachelor of Information Technology (B.I.T.) / Third Semester / Final  
+**Course:** BIT203CO/BIT273CO: Data Structure & Algorithm (New/Back)  
+**Time:** 03:00 hrs. | **Full Marks:** 80 | **Pass Marks:** 32
+
+*Candidates are required to give their answers in their own words as far as practicable.*  
+*Figures in the margin indicate full marks.*
 
 ### Group A
-**Answer TWO questions.** *(2 × 12 = 24)*
+*Answer TWO questions.* **(2 × 12 = 24)**
 
-1. Explain different types of graphs. Discuss shortest path algorithm with example.
+1. Define graph with its representation. Explain different graph traversal methods with proper illustrations.
+2. What is doubly linked list? Write an algorithm to insert a node in the middle of the list. Also discuss the advantage of doubly list over singly list.
+3. What is Dijkstra's algorithm? Explain with example.
 
-2. Explain binary tree with its type. Discuss Huffman algorithm with proper example.
+### Group B
+*Answer SEVEN questions.* **(7 × 8 = 56)**
 
-3. Explain the advantage of circular queue over linear queue. Write an algorithm to insert and delete an element in a linear queue.
+4. Explain PUSH and POP operations of stack, with algorithms and examples.
+5. What is circular queue? Write an algorithm to insert an element in a linear queue. *(Note: Check original paper wording—often refers to circular/linear queue.)*
+6. How Fibonacci series can be implemented with the help of recursion?
+7. Explain the different tree traversal algorithm with implementation.
+8. Why sorting is required? Explain Radix sort with example.
+9. What is searching? Explain sequential searching method with suitable example.
+10. Explain AVL tree with example.
+11. Write short notes on any TWO: **[4+4]**  
+    **(a)** Circular queue  
+    **(b)** Hashing  
+    **(c)** Spanning tree
 
 ---
 
+## 2021
+
+**Program:** Bachelor of Information Technology (B.I.T.) / Third Semester / Final  
+**Course:** BIT273CO: Data Structure & Algorithm (New Course)  
+**Time:** 03:00 hrs. | **Full Marks:** 80 | **Pass Marks:** 32
+
+*Candidates are required to give their answers in their own words as far as practicable.*  
+*Figures in the margin indicate full marks.*
+
+### Group A
+*Answer TWO questions.* **(2 × 12 = 24)**
+
+1. What is graph? Explain Kruskal's algorithm with example.
+2. What sorting? Explain Radix sort with example.
+3. Write algorithms for following singly linear linked list operations (insertion/deletion from the first node, insertion/deletion before a given node).
+
 ### Group B
-**Answer SEVEN questions.** *(7 × 8 = 56)*
+*Answer SEVEN questions.* **(7 × 8 = 56)**
 
-4. Discuss stack with its operations and applications.
-
-5. Explain the algorithm for evaluating a postfix expression.
-
-6. Explain linked list with its types. Differentiate between recursion with iteration.
-
-7. Explain ADT and its application. Discuss about TOH.
-
-8. Discuss different tree traversal methods with example.
-
-9. What is sorting? Explain merge sort with proper example.
-
-10. What is spanning tree? Explain with example.
-
-11. Explain different types of hash collision resolution techniques in brief.
-
-12. Write short notes on Any TWO: **[2 × 4 = 8]**
-    - **(a)** Priority queue
-    - **(b)** Hash function
-    - **(c)** Big O notation
+4. Write an algorithm with example to evaluate given postfix expression implementing stack.
+5. How circular queue removes the deficiency of linear queue? Explain.
+6. What is balanced tree? Explain Huffman Coding algorithm. **[2+6]**
+7. Explain pre-order and post-order tree traversal algorithms with example.
+8. What is searching? Explain binary search method with example.
+9. Discuss the efficiency of different sorting algorithms. Explain heap sort. **[4+4]**
+10. Explain insertion sort with example.
+11. What do you mean by keys in searching? Discuss collision resolution techniques in searching. **[2+6]**
+12. Explain Dijkstra's algorithm to find shortest path in a graph with example.
+13. Write short notes on any TWO: **[4+4]**  
+    **(a)** Priority queue  
+    **(b)** Hashing  
+    **(c)** Doubly linked list and its advantages
