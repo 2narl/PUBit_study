@@ -27,16 +27,15 @@ This folder contains previous examination question papers for **Purbanchal Unive
 
 2. What are linear equations? Explain with examples. Solve the following systems of equations by the factorization method.
 
-$$
+```math
 2x_1 + 2x_2 + 3x_3 = 17
-$$
-$$
+```
+```math
 3x_1 + 2x_2 + x_3 = 12
-$$
-$$
+```
+```math
 5x_1 + 2x_2 + 2x_3 = 18
-$$
-
+```
 3. Find the first and second derivatives at $x=4$ from the data given below:
 
    | X | 2 | 4 | 6 | 8 | 10 |
@@ -51,10 +50,9 @@ $$
 4. What do you mean by numerical methods? Explain absolute, relative, and percentage errors with appropriate examples.
 
 5. Obtain any one of the real roots of the given equation using the Newton-Raphson method:
-$$
+```math
 x^3 - x - 1 = 0
-$$
-
+```
 6. Find the cube root of 10 using the bisection method.
 
 7. What is interpolation? Find the Lagrange interpolation polynomial that agrees with the following data:
@@ -66,25 +64,23 @@ $$
    Use it to estimate $f(2.5)$.
 
 8. Solve the system by using the Gauss-Jordan method:
-$$
+```math
 2x + 7y + 3z = 5
-$$
-$$
+```
+```math
 2x + 4y + 9z = 15
-$$
-$$
+```
+```math
 2x + 3y + z = 9
-$$
-
+```
 9. Evaluate the following integral using Simpson's (1/3) rule:
-$$
+```math
 \int_{0}^{1} \frac{dx}{1 + x^2}
-$$
-
+```
 10. Using Euler's method, find the values of $y(0.3)$ and $y(0.4)$. Given:
-$$
+```math
 \frac{dy}{dx} = 2y,qquad y(0) = 1
-$$
+```
     Take $h=0.1$.
 
 ---
@@ -112,17 +108,16 @@ $$
 
 2. What are linear equations? Explain with examples. Solve the following systems of equations by Gauss Siedel iteration method.
 
-$$
+```math
 3x_1 + 6x_2 + x_3 = 16
-$$
-$$
+```
+```math
 2x_1 + 4x_2 + 3x_3 = 13
-$$
-$$
+```
+```math
 x_1 + 3x_2 + 2x_3 = 9
-$$
-
-3. Find $frac{d^2y}{dx^2}$ at $x=0.1$ from the following table:
+```
+3. Find $\frac{d^2y}{dx^2}$ at $x=0.1$ from the following table:
 
    | X | 0.0 | 1.0 | 2.0 | 3.0 | 4.0 |
    | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -136,10 +131,9 @@ $$
 4. What are numerical errors? Explain in detail the taxonomy of errors with necessary blocks.
 
 5. Obtain any one of the real roots of the given equation using the Bisection method:
-$$
+```math
 x^3 + x^2 - 1 = 0
-$$
-
+```
 6. Find the root of the equation $f(x)=x^2-3x+2$ using the Newton-Raphson method. Use $x_1=0$.
 
 7. What is interpolation? Find the Lagrange interpolation polynomial which agrees with the following data.
@@ -151,29 +145,27 @@ $$
    Use it to estimate $\cos(1.5)$.
 
 8. Solve the system by using the Gauss-Jordan method:
-$$
+```math
 3x_1 + 2x_2 + x_3 = 10
-$$
-$$
+```
+```math
 2x_1 + 3x_2 + 2x_3 = 14
-$$
-$$
+```
+```math
 x_1 + 2x_2 + 3x_3 = 14
-$$
-
+```
 9. Estimate the value of the integral using Simpson's (3/8) rule. Take $h=1$.
-$$
+```math
 \int_{2}^{7} \frac{1}{x},dx
-$$
-
+```
 10. Using Euler's method, find the values of $y(0.2)$ and $y(0.3)$. Given:
-$$
+```math
 \frac{dy}{dx} = 2y,qquad y(0) = 1
-$$
+```
     Take $h=0.1$.
 
 11. Use the fourth-order Runge-Kutta method to find the value of $y(0.6)$.  
-    Given: $frac{dy}{dx} = x + y$, $y(0)=3$, and $h=0.15$.
+    Given: $\frac{dy}{dx} = x + y$, $y(0)=3$, and $h=0.15$.
 
 ---
 
@@ -195,9 +187,9 @@ $$
 1. Define convergence. What is the method of iteration in solving numerical problems? Write an algorithm and a program to find a polynomial value at given point using Horner's method. **[2 + 2 + 8]**
 
 2. An object is dropped from a height of 1100 feet. By using elementary physics, the equation of motion is found to be:
-$$
+```math
 f(t) = 1100 - 16t^2
-$$
+```
    With the following set of data, approximate the data numerically in polynomial form and sketch the errors in approximation with analytical solution $f(t)$ for each observation time. **[8 + 4]**
 
    | Time (t) (in seconds) | Height $f(t)$ (in feet) |
@@ -209,16 +201,15 @@ $$
    | 4 | 844 |
 
 3. When is iteration used? Solve the system of equations using the Gauss-Seidel iterative method. **[2 + 10]**
-$$
+```math
 4x + y + z = -2
-$$
-$$
+```
+```math
 2x + 4y - z = 1
-$$
-$$
+```
+```math
 2x - 3y + 6z = 1
-$$
-
+```
 ---
 
 ## Group B
@@ -226,10 +217,9 @@ $$
 
 4. Evaluate the integral
 
-   $$
+   ```math
    \\int_{0}^{1} \frac{dx}{1+x^2}
-   $$
-
+   ```
    using Simpson's $\frac{3}{8}$ rule, taking 8 strips. Also estimate the error and the value of $\pi$.
 
 5. What is a Lagrange interpolation polynomial? Find the Lagrange interpolation polynomial from the data given below:
@@ -244,23 +234,21 @@ $$
 
 8. Solve
 
-   $$
+   ```math
    \frac{dy}{dx}-x^2-y^2=0
-   $$
-
+   ```
    using the fourth-order Runge-Kutta (RK4) method to find $y(1.8)$. The initial condition is $y(1)=1$ and $h=0.4$.
 
 9. Determine the largest eigenvalue and the corresponding eigenvectors for the matrix using the Power Method:
 
-   $$
+   ```math
    A=
    \begin{bmatrix}
    1 & 6 & 1 \\
    1 & 2 & 0 \\
    0 & 0 & 3
    \end{bmatrix}
-   $$
-
+   ```
 10. The distance travelled by a car is given in the table below. Find the velocity of the car at 5 minutes and the acceleration at 6.5 minutes using Numerical Differentiation.
 
     | Time (minutes) | 4.5 | 5.0 | 5.5 | 6.0 | 6.5 | 7.0 | 7.5 |
@@ -304,16 +292,15 @@ $$
 
 2. What is iterative process? When is it used? Solve the following system of equations by Gauss-Jacobi iterative method:
 
-   $$
+   ```math
    10x + 5y + 3z = 20
-   $$
-   $$
+   ```
+   ```math
    3x + 20y + 7z = 28
-   $$
-   $$
+   ```
+   ```math
    8x + 9y + 24z = 30
-   $$
-
+   ```
 3. Find $\frac{d^2y}{dx^2}$ at $x = 0.1$ from the following table.
 
    | X | 0.0 | 1.0 | 2.0 | 3.0 | 4.0 |
@@ -328,17 +315,15 @@ $$
 4. Discuss numerical methods. Explain in detail the taxonomy of errors with necessary blocks.
 
 5. Obtain any one of the real roots of the given equation using the Bisection method:
-   $$
+   ```math
    x^3 + x^2 - 1 = 0
-   $$
-
+   ```
 6. Find the root of the equation $f(x) = x^2 - 3x + 2$ using the Newton-Raphson method. Use $x_1 = 0$.
 
 7. Evaluate the following integral using Simpson's $3/8$ rule. Also estimate the value of $\ln 2$:
-   $$
+   ```math
    \int_0^1 \frac{dx}{1+x}
-   $$
-
+   ```
 8. What is interpolation? Find the Lagrange interpolation polynomial that agrees with the following data:
 
    | X | 1.0 | 1.1 | 1.2 |
@@ -349,16 +334,15 @@ $$
 
 9. Solve the following system by using the LU Decomposition method:
 
-   $$
+   ```math
    3x_1 + 2x_2 + x_3 = 10
-   $$
-   $$
+   ```
+   ```math
    2x_1 + 3x_2 + 2x_3 = 14
-   $$
-   $$
+   ```
+   ```math
    x_1 + 2x_2 + 3x_3 = 14
-   $$
-
+   ```
 10. Estimate the production of electricity for the year 1997 from the data given below:
 
     | Year | 1995 | 2000 | 2005 | 2010 | 2015 |
@@ -366,10 +350,9 @@ $$
     | **Production of electricity** | 2 | 5 | 10 | 12 | 18 |
 
 11. Use the fourth-order Runge-Kutta method to find the value of $y(0.2)$. Given:
-    $$
+    ```math
     \frac{dy}{dx} = x + y,\qquad y(0) = 3,\qquad h = 0.1
-    $$
-
+    ```
 ### 2022
 
 **University:** Purbanchal University  
@@ -394,9 +377,9 @@ $$
    | **y** | 2 | 7 | 14 | 20 | 28 | 32 | 46 |
 
 3. Using Runge-Kutta method of fourth order to solve the following differential equation in the interval $0 \le x \le 1$:
-   $$
+   ```math
    \frac{dy}{dx} = \frac{x^2 + y^2}{y^2 - x^2}, \qquad y(0) = 0.5, \qquad h = 0.5
-   $$
+   ```
    **[12]**
 
 ---
@@ -421,23 +404,21 @@ $$
    | **f(x)** | 1 | 8 | 27 | 64 |
 
 8. Solve the following system of equations using Gauss-Jordan Method:
-   $$
+   ```math
    \begin{aligned}
    10x_1 + x_2 + x_3 &= 12 \\
    x_1 + 10x_2 - x_3 &= 10 \\
    x_1 - 2x_2 + 10x_3 &= 9
    \end{aligned}
-   $$
-
+   ```
 9. Solve the following system of equations using Gauss-Seidel Method:
-   $$
+   ```math
    \begin{aligned}
    10x_1 + 2x_2 + x_3 &= 9 \\
    2x_1 + 20x_2 - 2x_3 &= -44 \\
    -2x_1 + 3x_2 + 10x_3 &= 22
    \end{aligned}
-   $$
-
+   ```
 10. Solve the differential equation $\frac{dy}{dx} = 2xy$, $y(0)=1$, for $0 \le x \le 1$ by Euler's method. Take $h=0.5$.
 
 11. The table below gives the values of distance travelled by a car at various time intervals during initial running. Estimate the velocity and acceleration at time $t=5$ sec.
@@ -466,19 +447,17 @@ $$
 **Answer TWO questions.** *(2 × 12 = 24)*
 
 1. Apply Runge-Kutta fourth order method to find an approximate value of $y$ for $x=0.2$, with step size $0.1$, if
-   $$
+   ```math
    \frac{dy}{dx} = 2x + 2y^2, \qquad y(0)=1.
-   $$
-
+   ```
 2. Solve the system of equations by factorization method:
-   $$
+   ```math
    \begin{aligned}
    x + 2y + 3z &= 14 \\
    2x + 5y + 2z &= 18 \\
    3x + y + 5z &= 20
    \end{aligned}
-   $$
-
+   ```
 3. **(a)** Determine the constants $a$ and $b$ by the method of least squares such that $y=ae^{bx}$ fits the following data:
 
    | x | 2 | 4 | 6 | 8 | 10 |
