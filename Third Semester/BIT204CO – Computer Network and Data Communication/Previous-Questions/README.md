@@ -210,7 +210,50 @@ This folder contains previous examination question papers for **Purbanchal Unive
     - **(c)** Transmission impairments
 
 ### 2022
-- *Question paper not added yet.*
+
+**University:** Purbanchal University  
+**Program:** Bachelor of Information Technology (B.I.T.) — Third Semester / Final  
+**Subject:** BIT204CO: Computer Network and Data Communication *(New Course)*  
+**Duration:** 03:00 hrs.  
+**Full Marks:** 80 | **Pass Marks:** 32
+
+> Candidates are required to give their answers in their own words as far as practicable.  
+> Figures in the margin indicate full marks.
+
+---
+
+## Group A
+**Answer TWO questions.** *(2 × 12 = 24)*
+
+1. Suppose that you have 50 PCs for networking in your organization. Which topology, network model, protocol, device, cable, and IP address you refer and prefer? Justify your answer.
+
+2. What is layered approach and what are its benefits? Explain layers of OSI reference model. **[4+8]**
+
+3. What is subnetting and why it is needed? A company has granted IP address `192.168.0.62`. The company needs four subnets. Design valid IP addresses, valid subnets, broadcast and sub network address of each subnet. **[4+8]**
+
+---
+
+## Group B
+**Answer SEVEN questions.** *(7 × 8 = 56)*
+
+4. A bit stream `1101011011` is transmitted using the standard CRC method. The generator polynomial is $x^4 + x + 1$. What is the actual bit string transmitted?
+
+5. Contrast and explain circuit switching and packet switching with examples.
+
+6. Write the significance of routing table. Explain any two routing protocols. **[3+5]**
+
+7. What is piggybacking? Explain sliding window protocol with suitable demonstration. **[2+6]**
+
+8. What is VPN? Explain types and protocols used in VPN.
+
+9. List and explain the different standards of IEEE 802.
+
+10. What is congestion control? Explain Leaky Bucket technique. **[4+4]**
+
+11. Write short notes on any TWO: **[4+4]**  
+    **(a)** HTTPS and FTPS  
+    **(b)** Digital signature  
+    **(c)** Network Topology
 
 ### 2021
 - *Question paper not added yet.*
