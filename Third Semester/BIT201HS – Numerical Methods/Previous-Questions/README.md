@@ -193,7 +193,7 @@ $2x - 3y + 6z = 1$
 
 9. Determine the largest eigenvalue and the corresponding eigenvectors for the matrix using the Power Method:
 
-   $A= \begin{bmatrix} 1 & 6 & 1$,\qquad $1 & 2 & 0$,\qquad $0 & 0 & 3 \end{bmatrix}$
+   $A= \begin{bmatrix} 1 & 6 & 1$, $1 & 2 & 0$, $0 & 0 & 3 \end{bmatrix}$
 10. The distance travelled by a car is given in the table below. Find the velocity of the car at 5 minutes and the acceleration at 6.5 minutes using Numerical Differentiation.
 
     | Time (minutes) | 4.5 | 5.0 | 5.5 | 6.0 | 6.5 | 7.0 | 7.5 |
@@ -279,7 +279,7 @@ $2x - 3y + 6z = 1$
     | **Production of electricity** | 2 | 5 | 10 | 12 | 18 |
 
 11. Use the fourth-order Runge-Kutta method to find the value of $y(0.2)$. Given:
-    $\frac{dy}{dx} = x + y,\qquad y(0) = 3,\qquad h = 0.1$
+    $\frac{dy}{dx} = x + y, y(0) = 3, h = 0.1$
 ### 2022
 
 **University:** Purbanchal University  
@@ -329,9 +329,9 @@ $2x - 3y + 6z = 1$
    | **f(x)** | 1 | 8 | 27 | 64 |
 
 8. Solve the following system of equations using Gauss-Jordan Method:
-   $10x_1 + x_2 + x_3= 12$,\qquad $x_1 + 10x_2 - x_3= 10$,\qquad $x_1 - 2x_2 + 10x_3= 9$
+   $10x_1 + x_2 + x_3= 12$, $x_1 + 10x_2 - x_3= 10$, $x_1 - 2x_2 + 10x_3= 9$
 9. Solve the following system of equations using Gauss-Seidel Method:
-   $10x_1 + 2x_2 + x_3= 9$,\qquad $2x_1 + 20x_2 - 2x_3= -44$,\qquad $-2x_1 + 3x_2 + 10x_3= 22$
+   $10x_1 + 2x_2 + x_3= 9$, $2x_1 + 20x_2 - 2x_3= -44$, $-2x_1 + 3x_2 + 10x_3= 22$
 10. Solve the differential equation $\frac{dy}{dx} = 2xy$, $y(0)=1$, for $0 \le x \le 1$ by Euler's method. Take $h=0.5$.
 
 11. The table below gives the values of distance travelled by a car at various time intervals during initial running. Estimate the velocity and acceleration at time $t=5$ sec.
@@ -362,7 +362,7 @@ $2x - 3y + 6z = 1$
 1. Apply Runge-Kutta fourth order method to find an approximate value of $y$ for $x=0.2$, with step size $0.1$, if
    $\frac{dy}{dx} = 2x + 2y^2, \qquad y(0)=1.$
 2. Solve the system of equations by factorization method:
-   $x + 2y + 3z= 14$,\qquad $2x + 5y + 2z= 18$,\qquad $3x + y + 5z= 20$
+   $x + 2y + 3z= 14$, $2x + 5y + 2z= 18$, $3x + y + 5z= 20$
 3. **(a)** Determine the constants $a$ and $b$ by the method of least squares such that $y=ae^{bx}$ fits the following data:
 
    | x | 2 | 4 | 6 | 8 | 10 |
