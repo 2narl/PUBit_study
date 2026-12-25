@@ -371,10 +371,161 @@ This folder contains previous examination question papers for **Purbanchal Unive
     \]
 
 ### 2022
-- *Question paper not added yet.*
+
+**University:** Purbanchal University  
+**Program:** Bachelor of Information Technology (B.I.T.) — Third Semester (Final)  
+**Subject:** BIT201HS / BIT280CO: Numerical Methods (New/Back)  
+**Duration:** 03:00 hrs.  
+**Full Marks:** 80 | **Pass Marks:** 32
+
+> Candidates are required to give their answers in their own words as far as practicable. The figures in the margin indicate full marks.
+
+---
+
+## Group A
+**Answer TWO questions.** *(2 × 12 = 24)*
+
+1. Describe the process of Numerical Computation with the help of a block diagram. Find a root of the equation \(e^x + \cos(x) - 1.2 = 0\) using Bisection Method correct up to 3 decimal places. **[5+7]**
+
+2. Define interpolation. Estimate \(y(12)\) and \(y(38)\) from the data given below:
+
+   | x | 10 | 15 | 20 | 25 | 30 | 35 | 40 |
+   | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+   | **y** | 2 | 7 | 14 | 20 | 28 | 32 | 46 |
+
+3. Using Runge-Kutta method of fourth order to solve the following differential equation in the interval \(0 \le x \le 1\):
+   \[
+   \frac{dy}{dx} = \frac{x^2 + y^2}{y^2 - x^2}, \qquad y(0) = 0.5, \qquad h = 0.5
+   \]
+   **[12]**
+
+---
+
+## Group B
+**Answer SEVEN questions.** *(7 × 8 = 56)*
+
+4. Define absolute and relative errors. If 1097 is the calculated value of \(e^7\), find the absolute, relative and percentage errors. **[2+6]**
+
+5. Determine the positive root of \(x^3 - x - 1 = 0\), correct up to three decimal places.
+
+6. Fit the straight line to the following data points:
+
+   | x | 1 | 1.2 | 2.4 | 3.1 | 4 |
+   | :---: | :---: | :---: | :---: | :---: | :---: |
+   | **y** | 5.8 | 10.2 | 14.6 | 20.5 | 30.7 |
+
+7. Using Lagrange's interpolation formula, compute the value of \(f(x)\) for \(x = 2.5\) from the following table:
+
+   | x | 1 | 2 | 3 | 4 |
+   | :---: | :---: | :---: | :---: | :---: |
+   | **f(x)** | 1 | 8 | 27 | 64 |
+
+8. Solve the following system of equations using Gauss-Jordan Method:
+   \[
+   \begin{aligned}
+   10x_1 + x_2 + x_3 &= 12 \\
+   x_1 + 10x_2 - x_3 &= 10 \\
+   x_1 - 2x_2 + 10x_3 &= 9
+   \end{aligned}
+   \]
+
+9. Solve the following system of equations using Gauss-Seidel Method:
+   \[
+   \begin{aligned}
+   10x_1 + 2x_2 + x_3 &= 9 \\
+   2x_1 + 20x_2 - 2x_3 &= -44 \\
+   -2x_1 + 3x_2 + 10x_3 &= 22
+   \end{aligned}
+   \]
+
+10. Solve the differential equation \(\frac{dy}{dx} = 2xy\), \(y(0)=1\), for \(0 \le x \le 1\) by Euler's method. Take \(h=0.5\).
+
+11. The table below gives the values of distance travelled by a car at various time intervals during initial running. Estimate the velocity and acceleration at time \(t=5\) sec.
+
+    | Time, \(t\) (sec) | 5 | 6 | 7 | 8 | 9 |
+    | :---: | :---: | :---: | :---: | :---: | :---: |
+    | **Distance travelled, \(s(t)\) (km)** | 10 | 14.5 | 19.5 | 25.5 | 32 |
+
+12. Write an algorithm to find the root of a nonlinear equation using Newton-Raphson method.
+
+---
 
 ### 2021
-- *Question paper not added yet.*
+
+**University:** Purbanchal University  
+**Program:** Bachelor of Information Technology (B.I.T.) — Third Semester (Final)  
+**Subject:** BIT280CO: Numerical Methods (New Course)  
+**Duration:** 03:00 hrs.  
+**Full Marks:** 80 | **Pass Marks:** 32
+
+> Candidates are required to give their answers in their own words as far as practicable. The figures in the margin indicate full marks.
+
+---
+
+## Group A
+**Answer TWO questions.** *(2 × 12 = 24)*
+
+1. Apply Runge-Kutta fourth order method to find an approximate value of \(y\) for \(x=0.2\), with step size \(0.1\), if
+   \[
+   \frac{dy}{dx} = 2x + 2y^2, \qquad y(0)=1.
+   \]
+
+2. Solve the system of equations by factorization method:
+   \[
+   \begin{aligned}
+   x + 2y + 3z &= 14 \\
+   2x + 5y + 2z &= 18 \\
+   3x + y + 5z &= 20
+   \end{aligned}
+   \]
+
+3. **(a)** Determine the constants \(a\) and \(b\) by the method of least squares such that \(y=ae^{bx}\) fits the following data:
+
+   | x | 2 | 4 | 6 | 8 | 10 |
+   | :---: | :---: | :---: | :---: | :---: | :---: |
+   | **Y** | 4.077 | 11.084 | 30.128 | 81.897 | 222.62 |
+
+   **(b)** Find the cubic polynomial which takes the values \(y(0)=1\), \(y(1)=0\), \(y(2)=1\), and \(y(3)=10\). Also obtain \(y(4)\) by Newton forward difference formula.
+
+---
+
+## Group B
+**Answer SEVEN questions.** *(7 × 8 = 56)*
+
+4. Given the table of values:
+
+   | X | 2.5 | 3.0 | 3.5 | 4.0 | 4.5 |
+   | :---: | :---: | :---: | :---: | :---: | :---: |
+   | **Y(X)** | 9.75 | 12.45 | 15.70 | 19.52 | 23.75 |
+
+   Estimate \(y(3.9)\) using Newton backward difference formula.
+
+5. Use Lagrange's formula to find the form of \(f(x)\), given that:
+
+   | X | 0 | 2 | 3 | 6 |
+   | :---: | :---: | :---: | :---: | :---: |
+   | **f(x)** | 648 | 704 | 729 | 792 |
+
+6. The distance \((s)\) covered by a car in a given time \((t)\) is given in the following table. Find the acceleration of the car at \(t=17\) minutes.
+
+   | Time (minutes) | 12 | 14 | 16 | 18 | 20 |
+   | :---: | :---: | :---: | :---: | :---: | :---: |
+   | **Distance (km)** | 14 | 18 | 23 | 25 | 34 |
+
+7. Find the value of \(\int \frac{1}{1+x}\,dx\) by Simpson's 1/3 rule. Hence estimate the approximate value of \(\ln 2\).  
+   *Note: The limits are not clearly printed in the question paper; standard limits for \(\ln 2\) are 0 to 1.*
+
+8. Find the root of the equation \(x^2 + 4\sin x = 0\), correct to four decimal places by using Newton-Raphson method.
+
+9. Find the positive root of \(x^3 - x - 1 = 0\), correct to two decimal places by Bisection method.
+
+10. Fit a straight line to the following data considering \(y\) as dependent variable.
+
+    | X | 1 | 2 | 3 | 5 | 7 |
+    | :---: | :---: | :---: | :---: | :---: | :---: |
+    | **Y** | 4 | 7 | 9 | 20 | 24 |
+
+11. Write a program to fit a straight line for the set of given data points using least square method.
 
 ---
 
