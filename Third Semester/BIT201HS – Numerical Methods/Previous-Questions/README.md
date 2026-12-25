@@ -78,12 +78,12 @@ $$
 
 9. Evaluate the following integral using Simpson's (1/3) rule:
 $$
-int_{0}^{1} rac{dx}{1 + x^2}
+\int_{0}^{1} \frac{dx}{1 + x^2}
 $$
 
 10. Using Euler's method, find the values of \(y(0.3)\) and \(y(0.4)\). Given:
 $$
-rac{dy}{dx} = 2y,qquad y(0) = 1
+\frac{dy}{dx} = 2y,qquad y(0) = 1
 $$
     Take \(h=0.1\).
 
@@ -122,7 +122,7 @@ $$
 x_1 + 3x_2 + 2x_3 = 9
 $$
 
-3. Find (rac{d^2y}{dx^2}) at \(x=0.1\) from the following table:
+3. Find (\frac{d^2y}{dx^2}) at \(x=0.1\) from the following table:
 
    | X | 0.0 | 1.0 | 2.0 | 3.0 | 4.0 |
    | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -140,7 +140,7 @@ $$
 x^3 + x^2 - 1 = 0
 $$
 
-6. Find the root of the equation (f(x) = x^2 - 3x + 2) using the Newton-Raphson method. Use \(x_1=0\).
+6. Find the root of the equation \(f(x)=x^2-3x+2\) using the Newton-Raphson method. Use \(x_1=0\).
 
 7. What is interpolation? Find the Lagrange interpolation polynomial which agrees with the following data.
 
@@ -161,19 +161,19 @@ $$
 x_1 + 2x_2 + 3x_3 = 14
 $$
 
-9. Estimate the value of the integral using Simpson's (3/8) rule. Take (h = 1).
+9. Estimate the value of the integral using Simpson's (3/8) rule. Take \(h=1\).
 $$
-int_{2}^{7} rac{1}{x},dx
+\int_{2}^{7} \frac{1}{x},dx
 $$
 
 10. Using Euler's method, find the values of \(y(0.2)\) and \(y(0.3)\). Given:
 $$
-rac{dy}{dx} = 2y,qquad y(0) = 1
+\frac{dy}{dx} = 2y,qquad y(0) = 1
 $$
     Take \(h=0.1\).
 
 11. Use the fourth-order Runge-Kutta method to find the value of \(y(0.6)\).  
-    Given: (rac{dy}{dx} = x + y), (y(0) = 3), and (h = 0.15).
+    Given: (\frac{dy}{dx} = x + y), \(y(0)=3\), and \(h=0.15\).
 
 ---
 
@@ -227,10 +227,10 @@ $$
 4. Evaluate the integral
 
    \[
-   \int_{0}^{1} \frac{dx}{1+x^2}
+   \\int_{0}^{1} \f\frac{dx}{1+x^2}
    \]
 
-   using Simpson's \(\frac{3}{8}\) rule, taking 8 strips. Also estimate the error and the value of \(\pi\).
+   using Simpson's \(\f\frac{3}{8}\) rule, taking 8 strips. Also estimate the error and the value of \(\pi\).
 
 5. What is a Lagrange interpolation polynomial? Find the Lagrange interpolation polynomial from the data given below:
 
@@ -245,7 +245,7 @@ $$
 8. Solve
 
    \[
-   \frac{dy}{dx}-x^2-y^2=0
+   \f\frac{dy}{dx}-x^2-y^2=0
    \]
 
    using the fourth-order Runge-Kutta (RK4) method to find \(y(1.8)\). The initial condition is \(y(1)=1\) and \(h=0.4\).
@@ -314,7 +314,7 @@ $$
    8x + 9y + 24z = 30
    \]
 
-3. Find \(\frac{d^2y}{dx^2}\) at \(x = 0.1\) from the following table.
+3. Find \(\f\frac{d^2y}{dx^2}\) at \(x = 0.1\) from the following table.
 
    | X | 0.0 | 1.0 | 2.0 | 3.0 | 4.0 |
    | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -336,7 +336,7 @@ $$
 
 7. Evaluate the following integral using Simpson's \(3/8\) rule. Also estimate the value of \(\ln 2\):
    \[
-   \int_0^1 \frac{dx}{1+x}
+   \int_0^1 \f\frac{dx}{1+x}
    \]
 
 8. What is interpolation? Find the Lagrange interpolation polynomial that agrees with the following data:
@@ -367,7 +367,7 @@ $$
 
 11. Use the fourth-order Runge-Kutta method to find the value of \(y(0.2)\). Given:
     \[
-    \frac{dy}{dx} = x + y,\qquad y(0) = 3,\qquad h = 0.1
+    \f\frac{dy}{dx} = x + y,\qquad y(0) = 3,\qquad h = 0.1
     \]
 
 ### 2022
@@ -395,7 +395,7 @@ $$
 
 3. Using Runge-Kutta method of fourth order to solve the following differential equation in the interval \(0 \le x \le 1\):
    \[
-   \frac{dy}{dx} = \frac{x^2 + y^2}{y^2 - x^2}, \qquad y(0) = 0.5, \qquad h = 0.5
+   \f\frac{dy}{dx} = \f\frac{x^2 + y^2}{y^2 - x^2}, \qquad y(0) = 0.5, \qquad h = 0.5
    \]
    **[12]**
 
@@ -438,7 +438,7 @@ $$
    \end{aligned}
    \]
 
-10. Solve the differential equation \(\frac{dy}{dx} = 2xy\), \(y(0)=1\), for \(0 \le x \le 1\) by Euler's method. Take \(h=0.5\).
+10. Solve the differential equation \(\f\frac{dy}{dx} = 2xy\), \(y(0)=1\), for \(0 \le x \le 1\) by Euler's method. Take \(h=0.5\).
 
 11. The table below gives the values of distance travelled by a car at various time intervals during initial running. Estimate the velocity and acceleration at time \(t=5\) sec.
 
@@ -467,7 +467,7 @@ $$
 
 1. Apply Runge-Kutta fourth order method to find an approximate value of \(y\) for \(x=0.2\), with step size \(0.1\), if
    \[
-   \frac{dy}{dx} = 2x + 2y^2, \qquad y(0)=1.
+   \f\frac{dy}{dx} = 2x + 2y^2, \qquad y(0)=1.
    \]
 
 2. Solve the system of equations by factorization method:
@@ -512,7 +512,7 @@ $$
    | :---: | :---: | :---: | :---: | :---: | :---: |
    | **Distance (km)** | 14 | 18 | 23 | 25 | 34 |
 
-7. Find the value of \(\int \frac{1}{1+x}\,dx\) by Simpson's 1/3 rule. Hence estimate the approximate value of \(\ln 2\).  
+7. Find the value of \(\int \f\frac{1}{1+x}\,dx\) by Simpson's 1/3 rule. Hence estimate the approximate value of \(\ln 2\).  
    *Note: The limits are not clearly printed in the question paper; standard limits for \(\ln 2\) are 0 to 1.*
 
 8. Find the root of the equation \(x^2 + 4\sin x = 0\), correct to four decimal places by using Newton-Raphson method.
