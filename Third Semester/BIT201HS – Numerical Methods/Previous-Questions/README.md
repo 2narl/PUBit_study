@@ -78,7 +78,7 @@ $$
 
 9. Evaluate the following integral using Simpson's (1/3) rule:
 $$
-\int_{0}^{1} \frac{dx}{1 + x^2}
+\int_{0}^{1} \\frac{dx}{1 + x^2}
 $$
 
 10. Using Euler's method, find the values of \(y(0.3)\) and \(y(0.4)\). Given:
@@ -122,7 +122,7 @@ $$
 x_1 + 3x_2 + 2x_3 = 9
 $$
 
-3. Find (\frac{d^2y}{dx^2}) at \(x=0.1\) from the following table:
+3. Find (\\frac{d^2y}{dx^2}) at \(x=0.1\) from the following table:
 
    | X | 0.0 | 1.0 | 2.0 | 3.0 | 4.0 |
    | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -163,7 +163,7 @@ $$
 
 9. Estimate the value of the integral using Simpson's (3/8) rule. Take \(h=1\).
 $$
-\int_{2}^{7} \frac{1}{x},dx
+\int_{2}^{7} \\frac{1}{x},dx
 $$
 
 10. Using Euler's method, find the values of \(y(0.2)\) and \(y(0.3)\). Given:
@@ -173,7 +173,7 @@ $$
     Take \(h=0.1\).
 
 11. Use the fourth-order Runge-Kutta method to find the value of \(y(0.6)\).  
-    Given: (\frac{dy}{dx} = x + y), \(y(0)=3\), and \(h=0.15\).
+    Given: (\\frac{dy}{dx} = x + y), \(y(0)=3\), and \(h=0.15\).
 
 ---
 
